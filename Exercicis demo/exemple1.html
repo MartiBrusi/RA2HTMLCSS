@@ -1,14 +1,56 @@
 <!DOCTYPE html>
 <html lang="ca">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exercici demo</title>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <script src="js/bootstrap.bundle.min.js"></script>
-    
+
 </head>
+
 <body>
-    <p class="text-white bg-primary"><strong>Bones soc en marti</strong></p>
+    <div class="container-sm text-center">
+        <h1 class="text-white bg-primary"><strong>Bones soc en marti</strong></h1>
+        <div class="row">
+            <div class="col-sm-8 col-lg-4 bg-success-subtle">
+                Column11
+            </div>
+            <div class="col-sm-4 col-lg-8 bg-warning-subtle">
+                Column12
+            </div>
+
+        </div>
+        <div class="row">
+            <div class="col">
+                Column21
+            </div>
+            <div class="col">
+                Column22
+            </div>
+            <div class="col">
+                Column23
+            </div>
+        </div>
+         <br><br><br>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                    aria-expanded="true" aria-controls="collapseOne">
+                    Que fer si la caldera te un llum vermell
+                </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                    <strong>Posa aigua al circuit
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+   
 </body>
+
 </html>
